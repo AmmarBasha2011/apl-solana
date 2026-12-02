@@ -1,0 +1,18 @@
+{
+  "name": "solana",
+  "version": "1.0.0",
+  "title": "مكتبة solana للغة APL",
+  "description": "عميل سولانا. كلمات عربية للغة APL تلف حزمة solana.",
+  "entry": "solana_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "solana"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "solana"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-solana"
+}
